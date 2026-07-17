@@ -1,2 +1,2 @@
 # NeuroFive-Solutions-Internship-
-A modern, responsive Full Stack Developer portfolio built with React, TypeScript, Vite, Tailwind CSS, Framer Motion, and React Three Fiber. Showcases my projects, skills, experience, certifications, and professional journey with interactive 3D animations and a clean, recruiter-friendly design.
+Hands-on web development projects built during the NeuroFive Solutions internship, focusing on responsive design, clean code, and real-world development workflows.
